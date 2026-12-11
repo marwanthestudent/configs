@@ -27,3 +27,6 @@ vim.api.nvim_create_autocmd('FileType', {
   pattern = { 'python' },
   callback = function() vim.treesitter.start() end,
 })
+
+
+vim.g.vimtex_quickfix_open_on_warning = 0

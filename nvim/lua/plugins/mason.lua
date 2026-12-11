@@ -65,6 +65,7 @@ return {
 			}
 			vim.lsp.config.texlab = {
 				capabilities = capabilities,
+				workspace_required = false,
 			}
 
 			-- Start servers automatically

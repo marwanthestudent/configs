@@ -1,6 +1,6 @@
 return {
 	"romgrk/barbar.nvim",
-	version = "^1.0.0",
+--	version = "^1.0.0",
 	dependencies = {
 		"lewis6991/gitsigns.nvim",
 		"nvim-tree/nvim-web-devicons",

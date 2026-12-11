@@ -29,6 +29,7 @@ return {
 				null_ls.builtins.formatting.verible_verilog_format.with({
 					extra_args = { "--indentation_spaces", "4" },
 				}),
+                require("none-ls.formatting.latexindent"),
 				null_ls.builtins.diagnostics.markdownlint,
 			},
 		})

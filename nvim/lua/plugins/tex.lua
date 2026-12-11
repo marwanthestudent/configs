@@ -1,7 +1,8 @@
 return {
 	"lervag/vimtex",
-	lazy = false, -- we don't want to lazy load VimTeX
-	-- tag = "v2.15", -- uncomment to pin to a specific release
+	version = false,
+	branch = "master",
+	lazy = false,
 	init = function()
 		-- VimTeX configuration goes here, e.g.
 		---- Use biber with latexmk
@@ -16,7 +17,7 @@ return {
 		}
 		vim.g.vimtex_view_zathura_use_synctex = 0
 		vim.g.vimtex_view_method = "zathura_simple"
-        vim.g.vimtex_compiler_biber = "biber"
+		vim.g.vimtex_compiler_biber = "biber"
 	end,
 }
 -- local leader = '\'
